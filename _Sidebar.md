@@ -5,4 +5,4 @@ Getting started
 Customization
 * [Styling the dialog](https://github.com/maltaisn/icondialoglib/wiki/Styling-the-dialog)
 * [Dialog settings](https://github.com/maltaisn/icondialoglib/wiki/Dialog-settings)
-* [Adding custom icons](https://github.com/maltaisn/icondialoglib/wiki/Adding-custom-icons))
+* [Adding custom icons](https://github.com/maltaisn/icondialoglib/wiki/Adding-custom-icons)
