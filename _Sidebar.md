@@ -6,7 +6,7 @@ Customization
 * [Styling the dialog](https://github.com/maltaisn/icondialoglib/wiki/Styling-the-dialog)
 * [Adding custom icons](https://github.com/maltaisn/icondialoglib/wiki/Adding-custom-icons)
 * [Custom icon filter](https://github.com/maltaisn/icondialoglib/wiki/Custom-icon-filter)
-* [Data objects](https://github.com/maltaisn/icondialoglib/wiki/Data-objects)
+* [Data classes](https://github.com/maltaisn/icondialoglib/wiki/Data-classes)
 
 More
 * [Translating](https://github.com/maltaisn/icondialoglib/wiki/Translating)
