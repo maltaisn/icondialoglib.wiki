@@ -6,6 +6,7 @@ Many settings are available to you to change the default appearance of the picke
         - `IconDialog.VISIBILITY_NEVER`: Never show search. `lang` is always set to null.
         - `IconDialog.VISIBILITY_IF_LANG_AVAILABLE`: Show search only if the language is available. `lang` sets the language of the app, or null to use the system language.
 <br>
+    - To know whether these settings will enable search, you can call `IconHelper.isSearchAvailable()`.
 
 - **`setTitle(int visibility, String title)`**: Set the dialog's title text and visibility. By default, the title is "Select icon" and title is only shown if search isn't.
     - `visibility`: 
