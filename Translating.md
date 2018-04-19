@@ -8,9 +8,10 @@ Yes the library allows searching for icons, but this isn't of much use if the us
 Translating this file should take from 3 to 5 hours depending on the language.
 
 - All labels need to be translated. Untranslated labels won't fallback to the default values, they will only be ignored that's very bad for search.
+- Keep labels by alphabetical order of name.
 - Use aliases sparingly. Do not include all possible synonyms, only the 2-3 most relevant. 90% of the labels shouldn't even need aliases. Aliases are meant to be use exclusively for synonyms, not for additional labels that would fit the context of an icon.
 - Make references to other labels that have a related meaning. For example, in the default set, `chess_king` references `king` because they are related. `fork` and `fork_content` however each have their value because they are unrelated, one is an ustensil while the other is an action in VCS. This rule is only for consistency, it doesn't actually matter.
-- Due to an Android bug, apostrophes aren't supported. To get around this, all `` ` `` backtick characters are automatically converted to apostrophes when labels are loaded. 
+- Due to an Android bug, apostrophes aren't supported. To get around this, all `` ` `` backtick characters are automatically converted to apostrophes when labels are loaded.
 
 ### References
 References can be made with `@label/name` to copy the whole label value, including all aliases if there are. This reference can be made from a label with or without aliases. To reference a specific alias in a label, it is possible to do `@label/name$alias`, `alias` being the index of the alias in the referenced label.
