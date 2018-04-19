@@ -23,6 +23,9 @@ As there is no way to know which locales are available for a resource in Android
 
 Add the translated language locale code there. This is used by the dialog to know if search is available or not.
 
+# Validation
+If you want to validate the labels and look for unescaped apostrophes, labels with the same value or bad references, you can take a look at the wiki page [Validating XML files](https://github.com/maltaisn/icondialoglib/wiki/Validating-XML).
+
 <hr>
 
 For languages with a different alphabet, the search and label normalization method will need to be changed, because right now it only keep 0-9 and A-Z characters.
