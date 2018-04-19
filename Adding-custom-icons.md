@@ -128,4 +128,4 @@ When a label with aliases is referenced, all of its alias will be copied to the 
 ```
 
 # Validating XML files
-The library does no error checking for errors in XML files. Common errors include empty labels, duplicate IDs, missing attributes, missing labels and bad label reference. Moreover, you may want to know about duplicate and unused labels or labels with the same value. There an experimental python script that can be used validate both files, more info on wiki page [Validating XML files](https://github.com/maltaisn/icondialoglib/wiki/Validating-XML).
+See wiki page [Validating XML files](https://github.com/maltaisn/icondialoglib/wiki/Validating-XML).
