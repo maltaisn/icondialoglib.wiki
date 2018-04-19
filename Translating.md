@@ -24,4 +24,6 @@ Add the translated language locale code there. This is used by the dialog to kno
 
 <hr>
 
+For languages with a different alphabet, the search and label normalization method will need to be changed, because right now it only keep 0-9 and A-Z characters.
+
 For more information, take a look at the default values in [`xml/icd_labels.xml`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/res/xml/icd_labels.xml) and the French translation in [`xml-fr/icd_labels.xml`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/res/xml-fr/icd_labels.xml). If you find a label  that is used by icons for two different meanings and two different words in your language, open an issue.
