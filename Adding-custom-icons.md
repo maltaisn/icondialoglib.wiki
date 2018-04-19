@@ -14,7 +14,7 @@ Icons grouped under a `<category>` tag will be defined using that category. The 
 The `<icon>` tag defines an icon. 
 - `id`: required, ID of the icon. Can be the same as a default icon to override it.
 - `category`: required, icon category ID. If icon is under a `<category>` tag, it can be omitted.
-- `labels`: required, the list of label names used by this icon. Each label is separated by commas. The order is important, it defines the order of appearance within a category. You can use labels from the default set in your custom icons.
+- `labels`: required, the list of label names used by this icon. Each label is separated by commas. You can use labels from the default set in your custom icons. The order is important, it defines the order of appearance within a category. In the rare case where a correct order can't be achieved by ordering labels, you can also use grouping labels beginning with an underscore `_`. The grouping labels are used for sorting but don't have any value.
 - `path`: SVG path data for the icon.
 
 If overwriting an icon, the only required tag is the ID.
