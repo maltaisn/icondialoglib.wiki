@@ -1,4 +1,4 @@
-The [`BaseIconFilter`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src\main\java\com\maltaisn\icondialog\BaseIconFilter.java) and [`IconFilter`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src\main\java\com\maltaisn\icondialog\IconFilter.java) icon filter provide default behavior for sorting and searching icons. It is possible to customize this behavior by subclassing any of the two classes. 
+The [`BaseIconFilter`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/java/com/maltaisn/icondialog/BaseIconFilter.java) and [`IconFilter`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/java/com/maltaisn/icondialog/IconFilter.java) icon filter provide default behavior for sorting and searching icons. It is possible to customize this behavior by subclassing any of the two classes. 
 
 For example, you may want to show your custom category with ID 100 before default ones, but because you cannot have an ID less than 0 and categories are shown by order of ID, it is not possible without subclassing. Here's how you could do it:
 ```java
