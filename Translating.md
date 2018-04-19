@@ -15,6 +15,13 @@ Translating this file should take from 3 to 5 hours depending on the language.
 ### References
 References can be made with `@label/name` to copy the whole label value, including all aliases if there are. This reference can be made from a label with or without aliases. To reference a specific alias in a label, it is possible to do `@label/name$alias`, `alias` being the index of the alias in the referenced label.
 
+# icondialog/build.gradle
+As there is no way to know which locales are available for a resource in Android, an array must be created manually. This array is created in the gradle file at the line
+
+    def lang = ["en", "fr"]
+
+Add the translated language locale code there. This is used by the dialog to know if search is available or not.
+
 <hr>
 
 For more information, take a look at the default values in [`xml/icd_labels.xml`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/res/xml/icd_labels.xml) and the French translation in [`xml-fr/icd_labels.xml`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/res/xml-fr/icd_labels.xml). If you find a label  that is used by icons for two different meanings and two different words in your language, open an issue.
