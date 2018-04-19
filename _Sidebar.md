@@ -11,4 +11,3 @@ Customization
 More
 * [Translating](https://github.com/maltaisn/icondialoglib/wiki/Translating)
 * [Validating XML files](https://github.com/maltaisn/icondialoglib/wiki/Validating-XML)
-* [About the icons](https://github.com/maltaisn/icondialoglib/wiki/About-the-icons)
