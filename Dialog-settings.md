@@ -45,7 +45,7 @@ The default implementation of `BaseIconFilter` allows a few settings for searchi
     <br>
 
     - **`setDisabledCategories(int... categories)`**: Disable specific categories to be hidden in the list.
-        - `categories`: array or varargs of category IDs.
+        - `categories`: array or varargs of category IDs. The IDs of default categories can be obtained with all the `IconHelper.CATEGORY_*` constants.
     <br>
     
     - **`setNormalizeSearch(boolean normalize)`**: Set whether to normalize search text, removing all diacritics all unicode characters, hyphens, apostrophes and more. By default, text is normalized.
