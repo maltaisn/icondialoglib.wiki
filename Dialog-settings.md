@@ -39,7 +39,7 @@ Many settings are available to you to change the default appearance of the picke
 
 - **`setIconFilter(BaseIconFilter filter)`**: Set a custom IconSearcher class to search and sort for icons. By default, icons are sorted by category, then by labels and then by ID. Search is normalized and multiple terms can be used by separated with ` `, `,` or `;`.
     - `filter`: Custom filter<br><br>
-The default implementation of `BaseIconFilter` allows a few settings for searching and sorting. All these methods also allow chaining. The default icon filter can be accessed with `IconDialog#getIconFilter()`
+The default implementation of `BaseIconFilter` allows a few settings for searching and sorting. All these methods also allow chaining. The default icon filter can be accessed with `IconDialog#getIconFilter()`<br><br>
     - **`setDisabledIcons(int... icons)`**: Disable specific icons to be hidden in the list.
         - `icons`: array or varargs of icon IDs.
     <br>
