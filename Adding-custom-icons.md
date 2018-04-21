@@ -74,12 +74,12 @@ The body of the tag is the value of the label. If this label has multiple value,
 The alias tag has no attribute, only a value in its body. The tag must be under a `<label>` tag.
 
 ## Label references
-Label values can make a reference to another label or alias. This can be used in a similar way as Android resource references, to have only one value for multiple labels. 
+Label values can make a reference to another label or alias. This can be used in a similar way as Android resource references, to have only one value for multiple labels.
 
 - `@label/name` makes reference to a label within your custom labels.
 - `@icd:label/name` makes reference refers a default label.
 
-When a label with aliases is referenced, all of its alias will be copied to the referencing label or alias. If you wish to make a reference to a specific alias however, you do it with `@label/name$alias`, `alias` being the index of the alias in the label. It is also possible to reference the overwritten label from the overwriting label.
+When a label with aliases is referenced, all of its alias will be copied to the referencing label or alias. If you wish to make a reference to a specific alias however, you do it with `@label/name$alias`, `alias` being the index of the alias in the label. It is also possible to reference the overwritten label from the overwriting label. Note that a reference cannot be made to a value that already is a reference, this is not supported.
 
 ## Example
 ```xml
