@@ -14,7 +14,7 @@ Translating this file should take from 3 to 5 hours depending on the language.
 - Due to an Android bug, apostrophes aren't supported. To get around this, all `` ` `` backtick characters are automatically converted to apostrophes when labels are loaded.
 
 ### References
-References can be made with `@label/name` to copy the whole label value, including all aliases if there are. This reference can be made from a label with or without aliases. To reference a specific alias in a label, it is possible to do `@label/name$alias`, `alias` being the index of the alias in the referenced label.
+References can be made with `@label/name` to copy the whole label value, including all aliases if there are. This reference can be made from a label with or without aliases. To reference a specific alias in a label, it is possible to do `@label/name$alias`, `alias` being the index of the alias in the referenced label. Make sure no never make a reference to another label who already makes a reference, this is not supported.
 
 # icondialog/build.gradle
 As there is no way to know which locales are available for a resource in Android, an array must be created manually. This array is created in the gradle file at the line
