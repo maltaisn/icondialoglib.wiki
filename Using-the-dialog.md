@@ -34,7 +34,9 @@ To set the initial selection of the dialog, there are two methods:
 - **`setSelectedIcons(int[] iconIds)`**: Set the initial selection with an array of icon IDs. Can be null to set no selection.
 - **`setSelectedIcons(Icon[] icons)`**: Set the initial selection with an array of icon objects. Can be null to set no selection.
 
-The calling Activity or Fragment needs to implement `IconDialog.Callback` to receive results. This interface has only one method that returns an array of `Icon`, used for both single and multiple selection modes. For more information on the `Icon` object, visit the wiki page: [Icon object](https://github.com/maltaisn/icondialoglib/wiki/Icon-object)
+The calling Activity or Fragment needs to implement `IconDialog.Callback` to receive results. This interface has only one method that returns an array of `Icon`, used for both single and multiple selection modes. If calling from a Fragment, you must call `setTargetFragment(YourFragment.this, 0)` on the dialog as well. 
+
+For more information on the `Icon` object, visit the wiki page: [Icon object](https://github.com/maltaisn/icondialoglib/wiki/Icon-object)
 
 ## Dialog settings
 Many settings are available for the dialog, see [Dialog settings](https://github.com/maltaisn/icondialoglib/wiki/Dialog-settings).
