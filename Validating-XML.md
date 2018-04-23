@@ -6,9 +6,9 @@ So if you have a lot of icons and can't find the source of a crash or want to ch
 Uncomment the part to validate extra icons and comment the part to validate default icons.
 ```python
 is_extra_icons = True
-icons_file = os.path.join(current_path, "yourapp\\app\\src\\main\\res\\xml\\icons.xml")
+icons_file = os.path.join(current_path, "app\\src\\main\\res\\xml\\icons.xml")
 label_file = "labels.xml"
-label_path = os.path.join(current_path, "yourapp\\app\\src\\main\\res\\xml")
+label_path = os.path.join(current_path, "app\\src\\main\\res\\xml")
 label_lang = ["", "-fr"]
 ```
 
