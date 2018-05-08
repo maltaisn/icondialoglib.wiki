@@ -38,5 +38,8 @@ The calling Activity or Fragment needs to implement `IconDialog.Callback` to rec
 
 For more information on the `Icon` object, visit the wiki page: [Icon object](https://github.com/maltaisn/icondialoglib/wiki/Icon-object)
 
+## Changing the language
+To handle language changes, you can register a broadcast receiver and call `DataHelper.reloadLabels()` to update labels for the new language. The same can be done if changing the language directly in the app.
+
 ## Dialog settings
 Many settings are available for the dialog, see [Dialog settings](https://github.com/maltaisn/icondialoglib/wiki/Dialog-settings).
