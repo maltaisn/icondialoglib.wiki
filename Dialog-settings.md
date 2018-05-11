@@ -29,8 +29,9 @@ Many settings are available to you to change the default appearance of the picke
     - `show`: Whether to show the "Clear" button or not. If select button isn't shown either, the whole button bar won't be shown.
 <br>
     
-- **`setAllowMultipleSelection(boolean allow)`**: Set whether user can select a single or multiple icons.
-    - `allow`: If allowed, multiple selection is possible.
+- **`setMaxSelection(int max, boolean showMessage)`**: Set the maximum number of icons that can be selected.
+    - `max`: Maximum number, or `IconDialog.MAX_SELECTION_NONE` for no maximum. By default this is 1.
+    - `showMessage`: If true, a message will be shown when maximum selection is reached. User will need to deselect icons to select others. If false, no message will be shown and first selected icon will be deselect to allow new selection. By default this is false.
 <br>
     
 - **`setLoadIconDrawables(boolean load)`**: Set whether all icon drawables will be preloaded when dialog is shown to allow a smoother. When the dialog is shown, a background thread loads all icon drawables. By default this is enabled. Loaded drawables can be freed with `IconHelper#freeIconDrawables()`.
