@@ -20,8 +20,9 @@ Each icon defines a list of labels to allow search. There are 3 types of labels:
 - **`getValue()`**: If label is a normal label, its value.
 - **`getAliases()`**: If label has aliases, the list of their values.
 - **`getOverwrittenLabel()`**: If extra icons are defined and this label has been overwritten, returns a label object containing the data of the overwritten label
+- **`isGroupLabel()`**: Checks if label is a group label, i.e only used for icon ordering and grouping.
 
-Labels implement `Comparable` and can compared to a name String or another Label.
+Labels implement `Comparable` and can compared to a name String or another Label. (only name is compared)
 
 ### LabelValue
 Label values and aliases are instances of `LabelValue` objects. When labels are loaded, a raw value is stored, but a normalized value is also found to be used for search.
