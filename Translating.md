@@ -13,6 +13,8 @@ Translating this file should take from 3 to 5 hours depending on the language.
 - Make references to other labels that have a related meaning. For example, in the default set, `chess_king` references `king` because they are related. `fork` and `fork_content` however each have their value because they are unrelated, one is an ustensil while the other is an action in VCS. This rule is only for consistency, it doesn't actually matter.
 - Due to an Android bug, apostrophes aren't supported. To get around this, all `` ` `` backtick characters are automatically converted to apostrophes when labels are loaded.
 
+Even more information can be found at the [Portuguese translation pull-request](https://github.com/maltaisn/icondialoglib/pull/1#issuecomment-391907085).
+
 ### References
 References can be made with `@label/name` to copy the whole label value, including all aliases if there are. This reference can be made from a label with or without aliases. To reference a specific alias in a label, it is possible to do `@label/name$alias`, `alias` being the index of the alias in the referenced label. Make sure no never make a reference to another label who already makes a reference, this is not supported.
 
