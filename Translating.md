@@ -3,6 +3,7 @@ Yes the library allows searching for icons, but this isn't of much use if the us
 # strings.xml
 - Basic action strings for the button and title, nothing hard
 - Category names, should be under 30 characters long for no display problems. The meaning of the name is very general, it shouldn't be precise, as many categories include very different icons.
+- Some strings are [ChoiceFormats](https://docs.oracle.com/javase/7/docs/api/java/text/ChoiceFormat.html), they look like this: `{0,choice,0#<Text for 0>|1#<Text for 1>|1&lt;<Text for {0}>}`. They are used to provide different values depending on the number. 
 
 # icd_labels.xml
 Translating this file should take from 3 to 5 hours depending on the language.
