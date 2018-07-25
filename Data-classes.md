@@ -1,7 +1,7 @@
 The icon dialog has a few data classes that defines icons, labels and categories. If you don't plan on using a custom icon filter, all you need is probably `Icon.getId()` and `Icon.getDrawable()`.
 
 ## Icon
-The dialog returns `Icon` objects for each selected icon. Alternatively, it is possible to get it from an ID with `IconHelper.getIcon(int id)`. For each ID, there is only one instance of an `Icon` object, so it is possible to compare them with `icon1 == icon2` as two same icons refer to the same object.
+The dialog returns `Icon` objects for each selected icon. Alternatively, it is possible to get it from an ID with `IconHelper.getIcon(int id)`. For each ID, there is only one instance of an `Icon` object, so it is possible to compare them with `icon1 == icon2` as two same icons refer to the same object. To get the total number of icons, use `IconHelper.getIconCount()`.
 
 - **`getId()`**: Get the icon ID. This is the data to save to be able to retrieve to icon later. Icon IDs won't ever change across different versions.
 - **`getCategory()`**: Get the `Category` object.
