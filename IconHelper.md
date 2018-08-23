@@ -26,6 +26,8 @@ public void doSomething(Context context) {
 }
 ```
 
+You can also check if data is loading with `isDataLoaded()`.
+
 ### Preloading icon drawables
 To preload icon drawables in memory, you can use `loadIconDrawables()` which works asynchronously. To stop the operation, use `stopLoadingDrawables()`. To enable garbage collection of loaded drawables, use `freeIconDrawables()`. This is used internally by the dialog with the option **`setLoadIconDrawables(boolean load)`**.
 
