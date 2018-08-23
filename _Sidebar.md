@@ -1,5 +1,6 @@
 ### Getting started
 * [Using the dialog](https://github.com/maltaisn/icondialoglib/wiki/Using-the-dialog)
+* [IconHelper](https://github.com/maltaisn/icondialoglib/wiki/IconHelper)
 * [Dialog settings](https://github.com/maltaisn/icondialoglib/wiki/Dialog-settings)
 * [IconView](https://github.com/maltaisn/icondialoglib/wiki/IconView)
 
