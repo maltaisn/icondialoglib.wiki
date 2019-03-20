@@ -1,6 +1,6 @@
 Yes the library allows searching for icons, but this isn't of much use if the user can't search in their preferred language. If you got some time on your hands and want to help, here's a quick tutorial on how to translate the library.
 
-There's a collection of images for all labels that show the icons that use the label. It can be download [here](https://github.com/maltaisn/icondialoglib/files/2957686/label-images.zip). Here's a preview:
+To help you translating the labels, there's a collection of images for all labels that show the icons using the label. It can be downloaded [here](https://github.com/maltaisn/icondialoglib/files/2957686/label-images.zip). Here's a preview:
 
 <img src="https://user-images.githubusercontent.com/33690959/54215269-0a5f3f00-44be-11e9-8e50-b08c5e8cccb0.png" alt="Label image"/>
 
