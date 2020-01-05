@@ -9,7 +9,3 @@ Welcome to the library's wiki! All documentation on how to use and customize the
 * [Adding custom icons](https://github.com/maltaisn/icondialoglib/wiki/Adding-custom-icons): Add your own icons and labels to the dialog.
 * [Custom icon filter](https://github.com/maltaisn/icondialoglib/wiki/Custom-icon-filter): Customize the sorting and searching algorithms.
 * [Data classes](https://github.com/maltaisn/icondialoglib/wiki/Data-classes): Get icons, categories and labels data.
-
-## More
-* [Translating](https://github.com/maltaisn/icondialoglib/wiki/Translating): Information on how to translate.
-* [Validating XML files](https://github.com/maltaisn/icondialoglib/wiki/Validating-XML): Usage of script to validate icons and labels XML files.
