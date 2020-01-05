@@ -1,11 +1,6 @@
-Welcome to the library's wiki! All documentation on how to use and customize the picker is available here. More documentation can also be found in the javadocs and in the source code.
+Welcome to the library's wiki! All documentation on how to use and customize the dialog is available here. More documentation can also be found in the javadocs.
 
-## Getting started
-* [Using the dialog](https://github.com/maltaisn/icondialoglib/wiki/Using-the-dialog): simple use of the dialog in an Activity.
-* [Dialog settings](https://github.com/maltaisn/icondialoglib/wiki/Dialog-settings): basic settings of the dialog.
-
-## Customization
-* [Styling the dialog](https://github.com/maltaisn/icondialoglib/wiki/Styling-the-dialog): Customize all aspects of the dialog with styles and attributes.
-* [Adding custom icons](https://github.com/maltaisn/icondialoglib/wiki/Adding-custom-icons): Add your own icons and labels to the dialog.
-* [Custom icon filter](https://github.com/maltaisn/icondialoglib/wiki/Custom-icon-filter): Customize the sorting and searching algorithms.
-* [Data classes](https://github.com/maltaisn/icondialoglib/wiki/Data-classes): Get icons, categories and labels data.
+- [**Example application**](https://github.com/maltaisn/icondialoglib/wiki/Example-application): simple application setup to use the icon dialog.
+- [Styling the dialog](https://github.com/maltaisn/icondialoglib/wiki/Styling-the-dialog): styling attributes explained
+- [Custom icon pack](https://github.com/maltaisn/icondialoglib/wiki/Custom-icon-packs): tutorial on how to create custom icon packs.
+- [Custom icon filter](https://github.com/maltaisn/icondialoglib/wiki/Custom-icon-filter): tutorial on to customize icon search.
