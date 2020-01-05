@@ -7,7 +7,7 @@ Note that your application must use Google's Material Components for themes and 
 ### Dependencies
 This application uses the following dependencies:
 ```
-implementation "com.maltaisn:icondialog:3.0.0"
+implementation "com.maltaisn:icondialog:3.1.0"
 implementation "com.maltaisn:iconpack-default:1.0.0"
 ```
 
@@ -16,10 +16,7 @@ implementation "com.maltaisn:iconpack-default:1.0.0"
 ```kotlin
 class App : Application() {
 
-    private var _iconPack: IconPack? = null
-
-    val iconPack: IconPack
-        get() = _iconPack ?: loadIconPack()
+    var iconPack: IconPack? = null
 
     override fun onCreate() {
         super.onCreate()
@@ -28,7 +25,7 @@ class App : Application() {
         loadIconPack()
     }
 
-    private fun loadIconPack(): IconPack {
+    private fun loadIconPack() {
         // Create an icon pack loader with application context.
         val loader = IconPackLoader(this)
 
@@ -36,8 +33,7 @@ class App : Application() {
         val iconPack = createDefaultIconPack(loader)
         iconPack.loadDrawables(loader.drawableLoader)
 
-        _iconPack = iconPack
-        return iconPack
+        this.iconPack = iconPack
     }
 }
 ```
@@ -60,7 +56,7 @@ class MainActivity : AppCompatActivity(), IconDialog.Callback {
         }
     }
 
-    override val iconDialogIconPack: IconPack
+    override val iconDialogIconPack: IconPack?
         get() = (application as App).iconPack
 
     override fun onIconDialogIconsSelected(dialog: IconDialog, icons: List<Icon>) {
@@ -90,11 +86,12 @@ public class App extends Application {
         loadIconPack();
     }
 
+    @Nullable
     public IconPack getIconPack() {
-        return iconPack != null ? iconPack : loadIconPack();
+        return iconPack;
     }
 
-    private IconPack loadIconPack() {
+    private void loadIconPack() {
         // Create an icon pack loader with application context.
         IconPackLoader loader = new IconPackLoader(this);
 
@@ -130,7 +127,7 @@ public class MainActivity extends AppCompatActivity implements IconDialog.Callba
         });
     }
 
-    @NotNull
+    @Nullable
     @Override
     public IconPack getIconDialogIconPack() {
         return ((App) getApplication()).getIconPack();
