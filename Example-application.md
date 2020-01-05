@@ -2,7 +2,7 @@ This page explains how to setup your application to use the icon dialog. In this
 
 The example application consist only of a button that opens the dialog when clicked. A toast is shown when icons are selected. Communication between the Activity or Fragment and the dialog is done by implementing the `IconDialog.Callback` interface. The icon pack is also provided via this callback.
 
-Note that your application must use Google's Material Components for themes and styles to work correctly.
+Note that your application must use Google's Material Components for themes and styles to work correctly. Also note that icon packs drawable are never loaded after being pack is created. For icons to be displayed in dialog, it's necessary to call `iconPack.loadDrawables`.
 
 ### Dependencies
 This application uses the following dependencies:
