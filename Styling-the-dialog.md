@@ -4,14 +4,14 @@ Many attributes are provided to style the dialog's views, colors, dimensions and
 You can change attribute in your app's `styles.xml`
 
 ```xml
-<style name="AppTheme" parent="Theme.AppCompat.Light.DarkActionBar">
+<style name="AppTheme" parent="Theme.MaterialComponents.DayNight">
     <item name="icdStyle">@style/CustomIconDialogStyle</item>
 </style>
 
 <!-- Your custom dialog style, don't forget to specify the parent style! -->
 <style name="CustomIconDialogStyle" parent="IcdStyle">
-    <item name="icdIconSize">30dp</item>
-    <item name="icdIconColor">#000000</item>
+    <item name="icdIconSize">72dp</item>
+    <item name="icdIconColor">#FF0000</item>
     <item name="icdListHeaderStyle">@style/CustomHeaderStyle</item>
 </style>
 
@@ -27,12 +27,11 @@ Parent style name is always the same as the attribute name, but starts with a ca
 ## Available attributes
 #### Icon appearance attributes
 - `icdIconSize`: Icon size. Default is 50dp.
-- `icdIconColor`: Icon color when not selected. Default is `?android:attr/textColorSecondary`.
-- `icdSelectedIconColor`: Icon color when selected. Default is `?attr/colorAccent`.
+- `icdIconColor`: Icon color when not selected. Default is `@color/material_on_background_emphasis_medium`.
+- `icdSelectedIconColor`: Icon color when selected. Default is `?attr/colorPrimary`.
 - `icdIconStyle`: Style for the icon ImageViews.
 
 #### Dialog attributes
-- `icdBackgroundColor`: Dialog background color. Default is `?android:attr/colorBackgroundFloating`
 - `icdMaxWidth`: Dialog max width. Default is *400dp*.
 - `icdMaxHeight`: Dialog max height. Default is *500dp*.
 
@@ -46,9 +45,6 @@ Parent style name is always the same as the attribute name, but starts with a ca
 - `icdDialogButtonStyle`: Style for the dialog's button.
 - `icdDialogTitleStyle`: Style for the dialog's title.
 - `icdDialogListStyle`: Style for the icon RecyclerView.
-- `icdDialogBtnTextSelect`: Style for the Select dialog button (text can be changed)
-- `icdDialogBtnTextCancel`: Style for the Cancel dialog button (text can be changed)
-- `icdDialogBtnTextSelectNone`: Style for the Clear dialog button (text can be changed)
 - `icdDividerDrawable`: Drawable used as a divider for search, sticky headers and button bar.
 
-Default values for styles can be found in [`styles.xml`](https://github.com/maltaisn/icondialoglib/blob/master/icondialog/src/main/res/values/styles.xml).
+Default values for styles can be found in [`styles.xml`](https://github.com/maltaisn/icondialoglib/blob/master/lib/src/main/res/values/styles.xml).
