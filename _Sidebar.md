@@ -9,7 +9,3 @@
 * [Adding custom icons](https://github.com/maltaisn/icondialoglib/wiki/Adding-custom-icons)
 * [Custom icon filter](https://github.com/maltaisn/icondialoglib/wiki/Custom-icon-filter)
 * [Data classes](https://github.com/maltaisn/icondialoglib/wiki/Data-classes)
-
-### More
-* [Translating](https://github.com/maltaisn/icondialoglib/wiki/Translating)
-* [Validating XML files](https://github.com/maltaisn/icondialoglib/wiki/Validating-XML)
