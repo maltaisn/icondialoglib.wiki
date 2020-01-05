@@ -1,0 +1,154 @@
+This page explains how to setup your application to use the icon dialog. In this example, the icon pack is loaded synchronously on application start, but you can load it as you'd like (coroutines, Rx, etc).
+
+The example application consist only of a button that opens the dialog when clicked. A toast is shown when icons are selected. Communication between the Activity or Fragment and the dialog is done by implementing the `IconDialog.Callback` interface. The icon pack is also provided via this callback.
+
+Note that your application must use Google's Material Components for themes and styles to work correctly.
+
+### Dependencies
+This application uses the following dependencies:
+```
+implementation "com.maltaisn:icondialog:3.0.0"
+implementation "com.maltaisn:iconpack-default:1.0.0"
+```
+
+## Kotlin
+###### App.kt
+```kotlin
+class App : Application() {
+
+    private var _iconPack: IconPack? = null
+
+    val iconPack: IconPack
+        get() = _iconPack ?: loadIconPack()
+
+    override fun onCreate() {
+        super.onCreate()
+
+        // Load the icon pack on application start.
+        loadIconPack()
+    }
+
+    private fun loadIconPack(): IconPack {
+        // Create an icon pack loader with application context.
+        val loader = IconPackLoader(this)
+
+        // Create an icon pack and load all drawables.
+        val iconPack = createDefaultIconPack(loader)
+        iconPack.loadDrawables(loader.drawableLoader)
+
+        _iconPack = iconPack
+        return iconPack
+    }
+}
+```
+###### MainActivity.kt
+```kotlin
+class MainActivity : AppCompatActivity(), IconDialog.Callback {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+
+        // If dialog is already added to fragment manager, get it. If not, create a new instance.
+        val iconDialog = supportFragmentManager.findFragmentByTag(ICON_DIALOG_TAG) as IconDialog?
+            ?: IconDialog.newInstance(IconDialogSettings())
+
+        val btn: Button = findViewById(R.id.btn_open_dialog)
+        btn.setOnClickListener {
+            // Open icon dialog
+            iconDialog.show(supportFragmentManager, ICON_DIALOG_TAG)
+        }
+    }
+
+    override val iconDialogIconPack: IconPack
+        get() = (application as App).iconPack
+
+    override fun onIconDialogIconsSelected(dialog: IconDialog, icons: List<Icon>) {
+        // Show a toast with the list of selected icon IDs.
+        Toast.makeText(this, "Icons selected: ${icons.map { it.id }}", Toast.LENGTH_SHORT).show()
+    }
+
+    companion object {
+        private const val ICON_DIALOG_TAG = "icon-dialog"
+    }
+}
+```
+
+## Java
+###### App.java
+```java
+public class App extends Application {
+
+    @Nullable
+    private IconPack iconPack;
+
+    @Override
+    public void onCreate() {
+        super.onCreate();
+
+        // Load the icon pack on application start.
+        loadIconPack();
+    }
+
+    public IconPack getIconPack() {
+        return iconPack != null ? iconPack : loadIconPack();
+    }
+
+    private IconPack loadIconPack() {
+        // Create an icon pack loader with application context.
+        IconPackLoader loader = new IconPackLoader(this);
+
+        // Create an icon pack and load all drawables.
+        iconPack = IconPackDefaultKt.createDefaultIconPack(loader);
+        iconPack.loadDrawables(loader.getDrawableLoader());
+
+        return iconPack;
+    }
+}
+```
+
+###### MainActivity.java
+```java
+public class MainActivity extends AppCompatActivity implements IconDialog.Callback {
+
+    private static final String ICON_DIALOG_TAG = "icon-dialog";
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        setContentView(R.layout.activity_main);
+
+        // If dialog is already added to fragment manager, get it. If not, create a new instance.
+        IconDialog dialog = (IconDialog) getSupportFragmentManager().findFragmentByTag(ICON_DIALOG_TAG);
+        IconDialog iconDialog = dialog != null ? dialog
+                : IconDialog.newInstance(new IconDialogSettings.Builder().build());
+
+        Button btn = findViewById(R.id.btn_open_dialog);
+        btn.setOnClickListener(v -> {
+            // Open icon dialog
+            iconDialog.show(getSupportFragmentManager(), ICON_DIALOG_TAG);
+        });
+    }
+
+    @NotNull
+    @Override
+    public IconPack getIconDialogIconPack() {
+        return ((App) getApplication()).getIconPack();
+    }
+
+    @Override
+    public void onIconDialogIconsSelected(@NotNull IconDialog dialog, @NotNull List<Icon> icons) {
+        // Show a toast with the list of selected icon IDs.
+        StringBuilder sb = new StringBuilder();
+        for (Icon icon : icons) {
+            sb.append(icon.getId());
+            sb.append(", ");
+        }
+        sb.delete(sb.length() - 2, sb.length());
+        Toast.makeText(this, "Icons selected: " + sb, Toast.LENGTH_SHORT).show();
+    }
+
+    @Override
+    public void onIconDialogCancelled() {}
+}
+```
