@@ -96,7 +96,7 @@ public class App extends Application {
         IconPackLoader loader = new IconPackLoader(this);
 
         // Create an icon pack and load all drawables.
-        iconPack = IconPackDefaultKt.createDefaultIconPack(loader);
+        iconPack = IconPackDefault.createDefaultIconPack(loader);
         iconPack.loadDrawables(loader.getDrawableLoader());
 
         return iconPack;
