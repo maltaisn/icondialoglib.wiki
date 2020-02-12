@@ -56,11 +56,16 @@ As you can see, tags can have a single value, or multiple values, defined with `
 
 ## Loading the icon pack
 The icon pack is loaded with the `IconPackLoader` class using the XML files and a list of supported locales.
+###### Kotlin
 ```kotlin
 val loader = IconPackLoader(context)
 val iconPack = loader.load(R.xml.icons, R.xml.tags, listOf(Locale.ENGLISH))
 ```
-
+###### Java
+```java
+IconPackLoader loader = new IconPackLoader(this);
+IconPack iconPack = loader.load(R.xml.icons, R.xml.tags, Collections.singletonList(Locale.ENGLISH), null);
+```
 You can also specify a parent pack to add or overwrite icons to an existing pack:
 ```kotlin
 val parentPack = createDefaultIconPack(loader)
