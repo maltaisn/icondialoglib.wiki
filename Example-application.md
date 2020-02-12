@@ -1,4 +1,6 @@
-This page explains how to setup your application to use the icon dialog. In this example, the icon pack is loaded synchronously on application start, but you can load it as you'd like (coroutines, Rx, etc).
+This page explains how to setup your application to use the icon dialog. 
+
+The icon pack is stored in an Application class (declared in `android:name` in the manifest) in order to keep it when the activity is destroyed, for example on a configuration change. It is loaded when the app starts, and will only be reloaded on app restart, for example after the system has killed the app in background. There are many other options for storing it, for example in a Dagger singleton, in a view model, or it can even be kept in the activity and reloaded each time the activity is recreated (i.e. in `onCreate`). You can also load it asynchronously, using RxJava or kotlin coroutines for example.
 
 The example application consist only of a button that opens the dialog when clicked. A toast is shown when icons are selected. Communication between the Activity or Fragment and the dialog is done by implementing the `IconDialog.Callback` interface. The icon pack is also provided via this callback.
 
@@ -88,10 +90,10 @@ public class App extends Application {
 
     @Nullable
     public IconPack getIconPack() {
-        return iconPack;
+        return iconPack != null ? iconPack : loadIconPack();
     }
 
-    private void loadIconPack() {
+    private IconPack loadIconPack() {
         // Create an icon pack loader with application context.
         IconPackLoader loader = new IconPackLoader(this);
 
