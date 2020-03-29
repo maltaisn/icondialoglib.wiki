@@ -23,7 +23,7 @@ Let's create a shapes icon pack. Icons XML has the following structure:
 The icon pack defines a global viewport width and height that applies to all icons. In addition icons can have the following attributes:
 - `id`: required, uniquely identifies the icon. Must be non-negative.
 - `tags`: optional, the list of tags separated by a comma.
-- `path`: required, SVG path data.
+- `path`/`src`: Icon data, either as SVG path data, or from a XML drawable (e.g.: `src="@drawable/ic_plus"`)
 - `width`: icon viewport width, overrides global width.
 - `height`: icon viewport height, overrides global height.
 - `category`: if icon isn't wrapped in a `<category>` element, specifies the icon's category.
