@@ -136,7 +136,7 @@ public class MainActivity extends AppCompatActivity implements IconDialog.Callba
     }
 
     @Override
-    public void onIconDialogIconsSelected(@NotNull IconDialog dialog, @NotNull List<Icon> icons) {
+    public void onIconDialogIconsSelected(@NonNull IconDialog dialog, @NonNull List<Icon> icons) {
         // Show a toast with the list of selected icon IDs.
         StringBuilder sb = new StringBuilder();
         for (Icon icon : icons) {
