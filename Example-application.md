@@ -9,9 +9,11 @@ Note that your application must use Google's Material Components for themes and 
 ### Dependencies
 This application uses the following dependencies:
 ```
-implementation "com.maltaisn:icondialog:3.1.0"
-implementation "com.maltaisn:iconpack-default:1.0.0"
+implementation "com.maltaisn:icondialog:3.3.0"
+implementation "com.maltaisn:iconpack-default:1.1.0"
 ```
+
+**Please use the latest versions as indicated in the README!**
 
 ## Kotlin
 ###### App.kt
